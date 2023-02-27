@@ -3,6 +3,7 @@ Attendees: Everyone
 Questions for TA/User:
 * Do we need to pre-cache pre-sort pre-query leaderboard within DB
 * Review attribution method
+* Snapshot of Project board?
 
 Demos/Sprint Review:
 
